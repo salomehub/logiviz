@@ -1,0 +1,37 @@
+# ==========================
+# Environment
+# ==========================
+.env
+src/.env
+
+# ==========================
+# Dependencies
+# ==========================
+src/vendor/
+src/node_modules/
+
+# ==========================
+# Laravel Cache & Logs
+# ==========================
+src/storage/logs/*
+!src/storage/logs/.gitignore
+
+src/bootstrap/cache/*
+!src/bootstrap/cache/.gitignore
+
+# ==========================
+# Database
+# ==========================
+data/mysql/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
