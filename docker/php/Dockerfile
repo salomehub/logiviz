@@ -12,6 +12,10 @@ RUN apt-get update && apt-get install -y \
     libonig-dev \
     libxml2-dev
 
+# Install Node.js 22 LTS
+RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+    && apt-get install -y nodejs
+
 RUN docker-php-ext-install \
     pdo \
     pdo_mysql \
