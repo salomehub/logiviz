@@ -10,7 +10,12 @@ RUN apt-get update && apt-get install -y \
     libjpeg62-turbo-dev \
     libfreetype6-dev \
     libonig-dev \
-    libxml2-dev
+    libxml2-dev \
+    gnupg
+
+# Install Node.js 22 LTS
+RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+    && apt-get install -y nodejs
 
 RUN docker-php-ext-install \
     pdo \
