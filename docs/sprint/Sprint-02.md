@@ -6,13 +6,18 @@ Build application foundation.
 
 ## Backlog
 
-- [ ] Authentication
-- [ ] Public Layout
-- [ ] Admin Layout
-- [ ] Dashboard
-- [ ] Database
-- [ ] Seeder
+## Completed
+- Authentication setup
+- Docker
+- UI Wireframe
+- ERD
+- Architecture Decision
 
-## Progress
+## Deliverables
+- DDD-001
+- Conceptual ERD v1.0
+- Public Layout Design
+- Admin Layout Design
 
-In Progress
+## Lessons Learned
+...
