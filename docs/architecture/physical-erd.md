@@ -18,10 +18,10 @@
 | ----------------- | ------------ | -------- | --- | --------------------- |
 | id                | UUID         | No       | PK  | Primary Key           |
 | name              | VARCHAR(100) | No       |     | Regency Name          |
-| longitude         | VARCHAR(100) | No       |     | Regency Longitude     |
-| latitude          | VARCHAR(100) | No       |     | Regency Latitude      |
-| total_subdistrict | VARCHAR(20)  | No       |     |                       |
-| total_sar_officer | NUMBER       | No       |     |                       |
+| longitude         | DECIMAL(10,7)| No       |     | Regency Longitude     |
+| latitude          | DECIMAL(10,7)| No       |     | Regency Latitude      |
+| total_subdistrict | INT          | No       |     |                       |
+| total_sar_officer | INT          | No       |     |                       |
 | created_at        | TIMESTAMP    | No       |     |                       |
 | updated_at        | TIMESTAMP    | No       |     |                       |
 | deleted_at        | TIMESTAMP    | Yes      |     | Soft Delete           |
@@ -33,15 +33,15 @@
 | ----------------- | ------------ | -------- | --- | ----------------------------|
 | id                | UUID         | No       | PK  | Primary Key                 |
 | name              | VARCHAR(100) | No       |     | Parameters Name             |
-| total_victim      | NUMBER       | Yes      |     |                             |
+| total_victim      | INT          | Yes      |     |                             |
 | regencies_id      | UUID         | No       | FK  | Regency.ID                  |
-| reporting_year    | NUMBER       | No       |     |                             |
-| category          | NUMBER       | No       |     | General Victim/Baby/Student |
-| victim_year_1     | NUMBER       | No       |     |                             |
-| victim_year_2     | NUMBER       | No       |     |                             |
-| victim_year_3     | NUMBER       | No       |     |                             |
-| victim_year_4     | NUMBER       | No       |     |                             |
-| victim_year_5     | NUMBER       | No       |     |                             |
+| reporting_year    | YEAR         | No       |     |                             |
+| category          | VARCHAR(50)  | No       |     | General Victim/Baby/Student |
+| victim_year_1     | INT          | Yes      |     |                             |
+| victim_year_2     | INT          | Yes      |     |                             |
+| victim_year_3     | INT          | Yes      |     |                             |
+| victim_year_4     | INT          | Yes      |     |                             |
+| victim_year_5     | INT          | Yes      |     |                             |
 | created_at        | TIMESTAMP    | No       |     |                             |
 | updated_at        | TIMESTAMP    | No       |     |                             |
 | deleted_at        | TIMESTAMP    | Yes      |     | Soft Delete                 |
